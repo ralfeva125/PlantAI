@@ -20,3 +20,10 @@ Thumbs.db
 
 yolov8n.pt
 prueba_gpu.py
+
+# Entornos virtuales locales
+.venv311/
+.venv*/
+
+# Copias de seguridad locales
+app/app_backup*.py
